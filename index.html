@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USAHELP | Studiare negli Stati Uniti (Visto F-1)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            DEFAULT: '#0b1f3a',
+                            light: '#163259',
+                            dark: '#071426'
+                        },
+                        badger: {
+                            DEFAULT: '#e05a2b',
+                            hover: '#c4491e',
+                            light: '#fff3ed'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Animazione leggera per le card e transizioni morbide */
+        .card-hover {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(15, 37, 64, 0.08), 0 8px 10px -6px rgba(15, 37, 64, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-[#f8fafc] text-slate-800 antialiased selection:bg-badger selection:text-white">
+
+    <!-- =================================================================
+1. HEADER / NAVBAR
+         ================================================================= -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo testuale USAHELP -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-9 h-9 rounded-xl bg-navy flex items-center justify-center text-white font-extrabold text-sm shadow-sm group-hover:bg-badger transition-colors">
+                        US
+                    </div>
+                    <span class="font-black text-lg sm:text-xl tracking-tight text-navy">
+                        USA<span class="text-badger">HELP</span>
+                    </span>
+                </a>
+
+                <!-- Link Desktop -->
+                <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
+                    <a href="#intro" class="hover:text-navy transition-colors">I 3 passi</a>
+                    <a href="#percorso" class="hover:text-navy transition-colors">Inizia il percorso</a>
+                    <a href="#chi-sono" class="hover:text-navy transition-colors">Chi sono</a>
+                    <a href="#experience" class="hover:text-navy transition-colors">Student Experience</a>
+                    <a href="#tariffe" class="hover:text-navy transition-colors">Tariffe</a>
+                    <a href="#contatti" class="hover:text-navy transition-colors">Contatti</a>
+                </nav>
+
+                <!-- CTA Desktop + Hamburger Mobile -->
+                <div class="flex items-center gap-3">
+                    <a href="#contatti" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-badger hover:bg-badger-hover text-white text-sm font-bold shadow-sm transition-all">
+                        Scrivimi
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Apri menu" class="md:hidden p-2 rounded-lg text-navy hover:bg-slate-100 transition-colors">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-100 bg-white px-4 pt-2 pb-5 space-y-2 shadow-lg">
+            <a href="#intro" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-navy">I 3 passi</a>
+            <a href="#percorso" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-navy">Inizia il percorso</a>
+            <a href="#chi-sono" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-navy">Chi sono</a>
+            <a href="#experience" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-navy">Student Experience</a>
+            <a href="#tariffe" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-navy">Tariffe</a>
+            <a href="#contatti" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-navy">Contatti</a>
+            <a href="#contatti" class="mt-2 block w-full text-center px-5 py-3 rounded-xl bg-badger text-white text-sm font-bold">
+                Scrivimi
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- =================================================================
+2. HERO SECTION (PAGINA INIZIALE)
+             ================================================================= -->
+        <section class="relative bg-navy text-white overflow-hidden">
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(224,90,43,0.2),transparent_45%)]"></div>
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(255,255,255,0.06),transparent_40%)]"></div>
+
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 lg:py-28">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <!-- Testo Hero -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs sm:text-sm font-medium text-orange-200">
+                            <span class="w-2 h-2 rounded-full bg-badger"></span>
+                            USAHELP • Visto F-1 e College negli USA
+                        </div>
+
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08]">
+                            Studiare negli Stati Uniti
+                        </h1>
+
+                        <p class="text-lg sm:text-xl text-slate-200 leading-relaxed max-w-2xl">
+                            Supporto pratico per l'iscrizione ai college senza fare i miei errori.
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+                            <a href="#percorso" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-badger hover:bg-badger-hover text-white font-bold text-sm sm:text-base shadow-lg shadow-orange-950/30 transition-all">
+                                Inizia il tuo percorso
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                            <a href="#chi-sono" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-bold text-sm sm:text-base transition-all">
+                                Chi sono
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Immagine Hero -->
+                    <div class="lg:col-span-5">
+                        <div class="relative rounded-2xl overflow-hidden shadow-2xl border-2 border-white/15 bg-navy-light aspect-[4/5] sm:aspect-[4/4] lg:aspect-[4/5]">
+                            <!-- SOSTITUISCI foto-1-campus.jpeg con la tua FOTO 1 (edificio Snow College con i pini) -->
+                            <img 
+                                src="foto-1-campus.jpeg" 
+                                alt="Edificio principale dello Snow College in Utah con i pini"
+                                onerror="this.src='https://placehold.co/800x1000/163259/FFFFFF?text=FOTO+1%0AEdificio+Snow+College%0Acon+i+pini'"
+                                class="w-full h-full object-cover"
+                            >
+                            <div class="absolute bottom-4 left-4 right-4 bg-navy/85 backdrop-blur-sm border border-white/15 rounded-xl p-3.5 flex items-center justify-between">
+                                <div>
+                                    <p class="text-xs uppercase tracking-wider text-orange-300 font-bold">Campus Reale</p>
+                                    <p class="text-sm font-semibold text-white">Snow College • Ephraim, Utah</p>
+                                </div>
+                                <div class="w-9 h-9 rounded-lg bg-badger flex items-center justify-center text-white shrink-0">
+                                    <i data-lucide="map-pin" class="w-4 h-4"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+3. SEZIONE INTRO / "I 3 PASSI PER PARTIRE:"
+             ================================================================= -->
+        <section id="intro" class="py-16 md:py-24 bg-white border-b border-slate-200/70">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-navy text-white rounded-3xl p-8 sm:p-12 md:p-16 text-center shadow-xl relative overflow-hidden">
+                    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(224,90,43,0.22),transparent_45%)]"></div>
+                    <div class="relative z-10 space-y-5">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-orange-300 font-bold text-xs sm:text-sm uppercase tracking-widest">
+                            I 3 PASSI PER PARTIRE:
+                        </span>
+                        <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold leading-snug tracking-tight max-w-4xl mx-auto">
+                            Guida completa passo dopo passo, senza costi delle agenzie. Ci sono passato, so come evitare gli errori e non ti chiedo cifre folli.
+                        </h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+4. SEZIONE "INIZIA IL TUO PERCORSO" (3 CARD)
+             ================================================================= -->
+        <section id="percorso" class="py-16 md:py-24 bg-[#f8fafc] border-b border-slate-200/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mx-auto text-center mb-12 md:mb-16">
+                    <span class="text-badger font-bold text-xs sm:text-sm uppercase tracking-wider">Il metodo USAHELP</span>
+                    <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-navy tracking-tight">
+                        Inizia il tuo percorso
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+                    <!-- Card 1: Trovare il college giusto -->
+                    <div class="card-hover bg-white rounded-2xl p-7 sm:p-8 border border-slate-200/90 shadow-sm flex flex-col">
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-12 h-12 rounded-xl bg-navy text-white flex items-center justify-center shadow-sm">
+                                <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-xs font-black tracking-widest text-slate-400">PASSO 01</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy mb-3">Trovare il college giusto</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            Non esiste un'università perfetta in assoluto, esiste quella giusta per te. Ti aiuto a filtrare le opzioni in base a budget, corso di studi, requisiti d'ingresso, posizione e stile di vita, così eviti di perdere mesi tra brochure e pagine confuse.
+                        </p>
+                    </div>
+
+                    <!-- Card 2: Documenti e visto F-1 -->
+                    <div class="card-hover bg-white rounded-2xl p-7 sm:p-8 border border-slate-200/90 shadow-sm flex flex-col">
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-12 h-12 rounded-xl bg-badger text-white flex items-center justify-center shadow-sm">
+                                <i data-lucide="file-check-2" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-xs font-black tracking-widest text-slate-400">PASSO 02</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy mb-3">Documenti e visto F-1</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            Supporto pratico su I-20, DS-160, tassa SEVIS e preparazione al colloquio in ambasciata senza ansia, così arrivi pronto e senza errori nella documentazione.
+                        </p>
+                    </div>
+
+                    <!-- Card 3: Arrivo e vita al campus -->
+                    <div class="card-hover bg-white rounded-2xl p-7 sm:p-8 border border-slate-200/90 shadow-sm flex flex-col">
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-12 h-12 rounded-xl bg-navy text-white flex items-center justify-center shadow-sm">
+                                <i data-lucide="plane-takeoff" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-xs font-black tracking-widest text-slate-400">PASSO 03</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy mb-3">Arrivo e vita al campus</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            Alloggio in dormitorio, prime spese, adattamento e consigli pratici di chi ci vive davvero, per ambientarti subito fin dal primo giorno in USA.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+5. SEZIONE "CHI SONO / PERCHÉ SCEGLIERE ME"
+             ================================================================= -->
+        <section id="chi-sono" class="py-16 md:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+                    <!-- Due foto reali affiancate -->
+                    <div class="lg:col-span-6 grid grid-cols-2 gap-4 sm:gap-5">
+                        <div class="rounded-2xl overflow-hidden shadow-lg border border-slate-200 aspect-[3/4] bg-navy">
+                            <!-- SOSTITUISCI foto-samuele-football.jpeg con la tua FOTO con la maglia da football dei Badgers sul campo di notte -->
+                            <img 
+                                src="foto-samuele-football.jpeg" 
+                                alt="Samuele Folgori con la maglia Badgers sul campo di notte"
+                                onerror="this.src='https://placehold.co/600x800/0b1f3a/FFFFFF?text=FOTO%0ASamuele+maglia%0ABadgers+(notte)'"
+                                class="w-full h-full object-cover"
+                            >
+                        </div>
+                        <div class="rounded-2xl overflow-hidden shadow-lg border border-slate-200 aspect-[3/4] bg-badger mt-6 sm:mt-8">
+                            <!-- SOSTITUISCI foto-samuele-canyon.jpeg con la tua FOTO al canyon con cappellino USA -->
+                            <img 
+                                src="foto-samuele-canyon.jpeg" 
+                                alt="Samuele Folgori al canyon in Utah con cappellino USA"
+                                onerror="this.src='https://placehold.co/600x800/e05a2b/FFFFFF?text=FOTO%0ASamuele+al+canyon%0Acappellino+USA'"
+                                class="w-full h-full object-cover"
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Testo Chi sono -->
+                    <div class="lg:col-span-6 space-y-5">
+                        <span class="text-badger font-bold text-xs sm:text-sm uppercase tracking-wider">Chi sono / Perché scegliere me</span>
+                        <h2 class="text-2xl sm:text-4xl font-extrabold text-navy tracking-tight leading-tight">
+                            Ciao, sono Samuele Folgori.
+                        </h2>
+                        <p class="text-slate-600 text-base leading-relaxed">
+                            Sono nato e cresciuto a Ravenna. Oggi vivo e studio Criminal Justice e Psychology negli Stati Uniti, in Utah, allo Snow College.
+                        </p>
+                        <p class="text-slate-600 text-base leading-relaxed">
+                            Non sono un'agenzia fredda che ti vende un pacchetto standard: ho fatto tutto il percorso da solo partendo da zero, tra moduli, burocrazia e visto F-1. Con <strong class="text-navy">USAHELP</strong> condivido tutto quello che ho imparato sul campo per farti evitare gli errori che costano tempo, soldi e stress.
+                        </p>
+                        <div class="pt-3">
+                            <a href="#contatti" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-navy hover:bg-navy-light text-white font-bold text-sm transition-colors">
+                                Facciamo una chiacchierata
+                                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+6. SEZIONE "STUDENT EXPERIENCE"
+             ================================================================= -->
+        <section id="experience" class="py-16 md:py-24 bg-[#f8fafc] border-t border-slate-200/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mx-auto text-center mb-12 md:mb-16">
+                    <span class="text-badger font-bold text-xs sm:text-sm uppercase tracking-wider">La vita vera oltre le lezioni</span>
+                    <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-navy tracking-tight">
+                        Student Experience
+                    </h2>
+                    <p class="mt-4 text-slate-600 text-base sm:text-lg">
+                        Quello che vivi davvero quando arrivi al college negli Stati Uniti.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+                    <!-- Card 1: Sport & weekend USA -->
+                    <article class="card-hover bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm flex flex-col">
+                        <div class="aspect-[4/3] bg-navy overflow-hidden">
+                            <!-- SOSTITUISCI foto-sport-usa.jpeg con la foto dello stadio BYU o della partita NBA -->
+                            <img 
+                                src="foto-sport-usa.jpeg" 
+                                alt="Sport e weekend USA"
+                                onerror="this.src='https://placehold.co/800x600/0b1f3a/FFFFFF?text=SPORT+%26+WEEKEND+USA'"
+                                class="w-full h-full object-cover"
+                            >
+                        </div>
+                        <div class="p-6 flex-1">
+                            <h3 class="text-lg font-bold text-navy mb-2">Sport & weekend USA</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Partite di college football allo stadio, serate NBA e tutta l'energia degli eventi americani dal vivo.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Card 2: Road trip & parchi nazionali -->
+                    <article class="card-hover bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm flex flex-col">
+                        <div class="aspect-[4/3] bg-badger overflow-hidden">
+                            <!-- SOSTITUISCI foto-roadtrip-usa.jpeg con Horseshoe Bend, Delicate Arch o Monument Valley -->
+                            <img 
+                                src="foto-roadtrip-usa.jpeg" 
+                                alt="Road trip e parchi nazionali dello Utah"
+                                onerror="this.src='https://placehold.co/800x600/e05a2b/FFFFFF?text=ROAD+TRIP+%26+PARCHI'"
+                                class="w-full h-full object-cover"
+                            >
+                        </div>
+                        <div class="p-6 flex-1">
+                            <h3 class="text-lg font-bold text-navy mb-2">Road trip & parchi nazionali</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Horseshoe Bend, Delicate Arch, Monument Valley e i canyon dello Utah a portata di weekend.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Card 3: Vita al campus e nuovi amici -->
+                    <article class="card-hover bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm flex flex-col">
+                        <div class="aspect-[4/3] bg-navy-light overflow-hidden">
+                            <!-- SOSTITUISCI foto-community-campus.jpeg con la foto di gruppo con gli amici al campus -->
+                            <img 
+                                src="foto-community-campus.jpeg" 
+                                alt="Vita al campus e nuovi amici internazionali"
+                                onerror="this.src='https://placehold.co/800x600/163259/FFFFFF?text=VITA+AL+CAMPUS+E+AMICI'"
+                                class="w-full h-full object-cover"
+                            >
+                        </div>
+                        <div class="p-6 flex-1">
+                            <h3 class="text-lg font-bold text-navy mb-2">Vita al campus e nuovi amici</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Serate pizza, student center e ragazzi da tutto il mondo: fare amicizia al college è naturale.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+7. SEZIONE "TARIFFE E PACCHETTI" (DOPO CHI SONO E STUDENT EXPERIENCE)
+             ================================================================= -->
+        <section id="tariffe" class="py-16 md:py-24 bg-white border-t border-slate-200/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mx-auto text-center mb-12 md:mb-16">
+                    <span class="text-badger font-bold text-xs sm:text-sm uppercase tracking-wider">Prezzi chiari e trasparenti</span>
+                    <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-navy tracking-tight">
+                        Tariffe e Pacchetti
+                    </h2>
+                    <p class="mt-4 text-slate-600 text-base sm:text-lg">
+                        Puoi scegliere i singoli step in base a quello che ti serve, oppure risparmiare con il pacchetto completo tutto incluso.
+                    </p>
+                </div>
+
+                <!-- 3 Card Singoli Servizi -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 mb-10">
+                    <!-- Servizio 1: Trovare il college -->
+                    <div class="card-hover bg-[#f8fafc] rounded-2xl p-7 sm:p-8 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-xs font-black tracking-widest text-slate-400 uppercase">Step 01</span>
+                                <div class="w-10 h-10 rounded-xl bg-navy text-white flex items-center justify-center">
+                                    <i data-lucide="search" class="w-5 h-5"></i>
+                                </div>
+                            </div>
+                            <h3 class="text-xl font-bold text-navy mb-2">Trovare il college</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                                Analisi del tuo budget, requisiti, corsi e città per individuare i college più adatti a te.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-200/80">
+                            <p class="text-3xl font-black text-navy">150 €</p>
+                        </div>
+                    </div>
+
+                    <!-- Servizio 2: Iscrizione -->
+                    <div class="card-hover bg-[#f8fafc] rounded-2xl p-7 sm:p-8 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-xs font-black tracking-widest text-slate-400 uppercase">Step 02</span>
+                                <div class="w-10 h-10 rounded-xl bg-navy text-white flex items-center justify-center">
+                                    <i data-lucide="clipboard-check" class="w-5 h-5"></i>
+                                </div>
+                            </div>
+                            <h3 class="text-xl font-bold text-navy mb-2">Iscrizione al college</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                                Supporto pratico nella compilazione dell'application, raccolta documenti e ottenimento dell'I-20.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-200/80">
+                            <p class="text-3xl font-black text-navy">250 €</p>
+                        </div>
+                    </div>
+
+                    <!-- Servizio 3: Visto F-1 -->
+                    <div class="card-hover bg-[#f8fafc] rounded-2xl p-7 sm:p-8 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-xs font-black tracking-widest text-slate-400 uppercase">Step 03</span>
+                                <div class="w-10 h-10 rounded-xl bg-navy text-white flex items-center justify-center">
+                                    <i data-lucide="stamp" class="w-5 h-5"></i>
+                                </div>
+                            </div>
+                            <h3 class="text-xl font-bold text-navy mb-2">Pratica Visto F-1</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                                Guida passo dopo passo per DS-160, tassa SEVIS, prenotazione e preparazione al colloquio in ambasciata.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-200/80">
+                            <p class="text-3xl font-black text-navy">250 €</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card Offerta Finale: Pacchetto Completo 400 € -->
+                <div class="bg-navy text-white rounded-3xl p-8 sm:p-10 lg:p-12 shadow-xl relative overflow-hidden mb-12">
+                    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(224,90,43,0.28),transparent_50%)]"></div>
+                    <div class="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+                        <div class="space-y-3 max-w-2xl">
+                            <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-badger text-white text-xs font-bold uppercase tracking-wider">
+                                Offerta Completa • Risparmi 250 €
+                            </span>
+                            <h3 class="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight">
+                                Percorso Completo "Tutto incluso"
+                            </h3>
+                            <p class="text-slate-200 text-sm sm:text-base leading-relaxed">
+                                Pagando tutto subito hai l'intero affiancamento dalla scelta del college fino al visto F-1 e ai consigli per la vita al campus, invece di pagare i 3 step separati (650 €).
+                            </p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row lg:flex-col items-start sm:items-center lg:items-end gap-4 shrink-0">
+                            <div class="text-left lg:text-right">
+                                <p class="text-sm text-slate-300 line-through font-semibold">Valore separato: 650 €</p>
+                                <p class="text-4xl sm:text-5xl font-black text-white">400 €</p>
+                                <p class="text-xs text-orange-300 font-semibold mt-1">Pagamento unico finale</p>
+                            </div>
+                            <a href="#contatti" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-badger hover:bg-badger-hover text-white font-bold text-sm sm:text-base shadow-lg transition-all">
+                                Blocca l'offerta a 400 €
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cosa è incluso / Cosa è escluso -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+                    <!-- Box: Cosa è incluso -->
+                    <div class="bg-[#f8fafc] rounded-2xl p-7 sm:p-8 border border-emerald-200/80 shadow-sm">
+                        <div class="flex items-center gap-3 mb-5">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                                <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-navy">Cosa è incluso</h3>
+                        </div>
+                        <ul class="space-y-3.5 text-sm sm:text-base text-slate-700">
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5"></i>
+                                <span><strong>Chiamate su appuntamento</strong> per guidarti passo dopo passo e rispondere a ogni dubbio.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5"></i>
+                                <span><strong>Supporto diretto via messaggi o email</strong> per tutta la durata del percorso scelto.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5"></i>
+                                <span><strong>Guida alla scelta del college</strong>, budget, corsi e requisiti d'ingresso.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5"></i>
+                                <span><strong>Revisione documenti e pratiche</strong> (I-20, DS-160, SEVIS) e preparazione al colloquio.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5"></i>
+                                <span><strong>Consigli pratici reali</strong> su dormitorio, prime spese e vita al campus negli USA.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Box: Cosa è escluso -->
+                    <div class="bg-[#f8fafc] rounded-2xl p-7 sm:p-8 border border-slate-200 shadow-sm">
+                        <div class="flex items-center gap-3 mb-5">
+                            <div class="w-10 h-10 rounded-xl bg-slate-200 text-slate-700 flex items-center justify-center shrink-0">
+                                <i data-lucide="x-circle" class="w-5 h-5"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-navy">Cosa è escluso</h3>
+                        </div>
+                        <ul class="space-y-3.5 text-sm sm:text-base text-slate-700">
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="x" class="w-5 h-5 text-slate-400 shrink-0 mt-0.5"></i>
+                                <span><strong>Rette universitarie</strong>, tasse d'iscrizione ufficiali del college (application fee) e alloggio.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="x" class="w-5 h-5 text-slate-400 shrink-0 mt-0.5"></i>
+                                <span><strong>Tassa SEVIS</strong> e tariffa consolare per il visto F-1 (DS-160).</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="x" class="w-5 h-5 text-slate-400 shrink-0 mt-0.5"></i>
+                                <span><strong>Voli aerei</strong>, assicurazione sanitaria e spese personali.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="x" class="w-5 h-5 text-slate-400 shrink-0 mt-0.5"></i>
+                                <span><strong>Traduzioni giurate</strong> o certificazioni linguistiche ufficiali (es. TOEFL/Duolingo).</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+8. SEZIONE CONTATTI / CALL TO ACTION FINALE
+             ================================================================= -->
+        <section id="contatti" class="py-16 md:py-24 bg-navy text-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <span class="text-orange-300 font-bold text-xs sm:text-sm uppercase tracking-wider">Contatti</span>
+                <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">
+                    Facciamo una chiacchierata iniziale
+                </h2>
+                <p class="mt-4 text-slate-300 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
+                    Hai domande sui college, sui costi o sul visto F-1? Scrivimi in DM su Instagram o mandami un'email: ti rispondo io di persona, senza impegno.
+                </p>
+
+                <!-- Pulsanti diretti Instagram ed Email -->
+                <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="https://www.instagram.com/samufolgori/" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-badger hover:bg-badger-hover text-white font-bold text-sm sm:text-base shadow-lg transition-all">
+                        <i data-lucide="instagram" class="w-5 h-5"></i>
+                        Scrivimi su Instagram
+                    </a>
+                    <a href="mailto:samusahelp@gmail.com" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-bold text-sm sm:text-base transition-all">
+                        <i data-lucide="mail" class="w-5 h-5"></i>
+                        Mandami un'email
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =================================================================
+         FOOTER
+         ================================================================= -->
+    <footer class="bg-navy-dark text-slate-400 py-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+            <div class="font-black text-white text-base tracking-tight">
+                USA<span class="text-badger">HELP</span>
+            </div>
+            <p class="text-center sm:text-right text-xs sm:text-sm">
+                &copy; 2026 Samuele Folgori — Supporto pratico per studiare negli Stati Uniti (Visto F-1).
+            </p>
+        </div>
+    </footer>
+
+    <!-- Script interattività -->
+    <script>
+        lucide.createIcons();
+
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+        }
+    </script>
+</body>
+</html>
